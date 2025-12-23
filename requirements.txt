@@ -1,0 +1,18 @@
+face_recognition
+opencv-python
+numpy
+haarcascade
+dlib
+
+
+
+cd C:\Users\satya\OneDrive\Desktop\FaceRecognition
+
+
+
+python app.py
+
+
+python register_face.py
+
+python recognize_face.py
